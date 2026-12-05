@@ -1,0 +1,27 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060e;
+  color: #cfe6ff;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 0 14px;
+}
+#view {
+  width: min(1280px, 98vw);
+  height: auto;
+  border: 1px solid #1d3a5f;
+  border-radius: 6px;
+  background: #050914;
+  box-shadow: 0 0 42px rgba(38, 96, 178, 0.35);
+}
+#hint {
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #7fa6cf;
+}

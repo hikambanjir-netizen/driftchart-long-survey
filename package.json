@@ -1,0 +1,1 @@
+{"description":"Driftchart — The Long Survey: a space exploration game for make.fun.","name":"driftchart-long-survey","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
